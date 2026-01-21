@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/blockchain_training/static/css/main.ca923407.css",
+    "main.js": "/blockchain_training/static/js/main.540064df.js",
+    "index.html": "/blockchain_training/index.html",
+    "main.ca923407.css.map": "/blockchain_training/static/css/main.ca923407.css.map",
+    "main.540064df.js.map": "/blockchain_training/static/js/main.540064df.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.ca923407.css",
+    "static/js/main.540064df.js"
+  ]
+}
